@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="EMOTION — situational clarity for modern relationships. Privacy Policy and Terms of Service."
+    />
+    <title>EMOTION — Legal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav-inner" aria-label="Main">
+        <a class="brand" href="index.html">
+          <span class="brand-dot" aria-hidden="true"></span>
+          EMOTION
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle menu"
+        >
+          ☰
+        </button>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="hero-eyebrow">
+          <span aria-hidden="true">◆</span> Relationship Intelligence
+        </p>
+        <h1>Situational clarity for modern relationships.</h1>
+        <p class="hero-lead">
+          EMOTION is an educational guidance app for reflection, emotional
+          trends, and relationship insight. This site hosts our legal policies
+          for the Android app and support communications.
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🔒</div>
+            <h2>Privacy Policy</h2>
+            <p>
+              What data we collect, how we use it, your export and deletion
+              rights, and third-party processors.
+            </p>
+            <a class="card-link" href="privacy.html">Read Privacy Policy →</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">📋</div>
+            <h2>Terms of Service</h2>
+            <p>
+              Eligibility, acceptable use, disclaimers, liability, and your
+              agreement when using EMOTION.
+            </p>
+            <a class="card-link" href="terms.html">Read Terms of Service →</a>
+          </article>
+
+          <article class="card card-wide">
+            <div class="card-icon" aria-hidden="true">⚠️</div>
+            <h2>Educational guidance only</h2>
+            <p>
+              EMOTION is not therapy, medical advice, legal advice, or emergency
+              support. If you are in danger or need urgent help, contact local
+              emergency services or a qualified professional.
+            </p>
+          </article>
+        </div>
+
+        <div class="contact-strip">
+          <p>
+            Questions about privacy, data, or legal inquiries?
+            <a href="mailto:emotionapp.care@gmail.com">emotionapp.care@gmail.com</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li>
+            <a href="mailto:emotionapp.care@gmail.com">Contact</a>
+          </li>
+        </ul>
+        <p class="footer-copy">© 2026 EMOTION. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var toggle = document.querySelector(".nav-toggle");
+        var menu = document.getElementById("nav-menu");
+        if (!toggle || !menu) return;
+        toggle.addEventListener("click", function () {
+          var open = menu.classList.toggle("is-open");
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+      })();
+    </script>
+  </body>
+</html>
